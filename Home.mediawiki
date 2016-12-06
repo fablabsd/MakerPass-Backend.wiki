@@ -1,12 +1,12 @@
 
 Makepass Manual:<br>
-https://docs.google.com/document/d/1fPqSwuIikX4jZJXqQGzAA7xpV1O-lz3zaKzlu7fheyE/edit
+https://docs.google.com/document/d/1fPqSwuIikX4jZJXqQGzAA7xpV1O-lz3zaKzlu7fheyE/edit?usp=sharing
 
 Pseudocode:<br>
-https://docs.google.com/document/d/1g8-gFrnWdfTJmeZjrgX9CFGZvr1SpZfaFOnEIplvkQA/edit
+https://docs.google.com/document/d/1g8-gFrnWdfTJmeZjrgX9CFGZvr1SpZfaFOnEIplvkQA/edit?usp=sharing
 
 State Diagram:<br>
-https://drive.google.com/drive/folders/0B5_Tuqp1IiPHWWxNbnNqNDV1bjQ
+https://drive.google.com/file/d/0B5_Tuqp1IiPHdjlQWXNCcVRqZ3M/view?usp=sharing
 
 
 
